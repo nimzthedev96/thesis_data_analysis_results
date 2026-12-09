@@ -1,0 +1,6 @@
+test_type,comparison,power,metric,value,alpha,n1,n2
+two_sample_t,junior vs senior (43 vs 49),0.8,minimum_detectable_d,0.5917559781118557,0.05,43,49.0
+two_sample_t,junior vs middle (43 vs 32),0.8,minimum_detectable_d,0.6628337749765914,0.05,43,32.0
+two_sample_t,middle vs senior (32 vs 49),0.8,minimum_detectable_d,0.644627793431146,0.05,32,49.0
+one_way_anova,three-group ANOVA (n=124),0.8,minimum_detectable_f,0.28223284737452886,0.05,124,
+pearson_r_full_sample,"reliance-verification correlation, full sample (n=124)",0.8,minimum_detectable_r,0.2493218338104003,0.05,124,

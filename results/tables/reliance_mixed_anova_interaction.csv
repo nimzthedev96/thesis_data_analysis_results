@@ -1,0 +1,2 @@
+method,interaction_p,interaction_significant,interaction_F,eps_gg,eps_hf,correction_used,df1_corrected,df2_corrected,interaction_p_gg,df1_gg,df2_gg,interaction_np2
+pingouin.mixed_anova,0.06821448680120458,False,1.7894311658983215,0.8559896071593226,0.8912841480343268,Huynh-Feldt,8.912841480343268,539.2269095607677,0.07141087104370185,8.559896071593226,517.8737123313902,0.02872768513702504

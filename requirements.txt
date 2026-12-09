@@ -1,0 +1,9 @@
+jupyterlab==4.6.4
+nbconvert==7.17.1
+numpy==2.5.3
+pandas==3.0.6
+scipy==1.18.1
+statsmodels==0.15.0
+pingouin==0.7.0
+matplotlib==3.11.2
+seaborn==0.13.2

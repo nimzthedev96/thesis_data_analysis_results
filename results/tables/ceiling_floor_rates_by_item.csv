@@ -1,0 +1,26 @@
+column,floor_pct,ceiling_pct
+R: Feature implementation,0.0,12.096774193548388
+R: Debugging,1.6129032258064515,10.483870967741936
+R: Refactoring,0.8064516129032258,13.709677419354838
+R: Testing,4.838709677419355,20.967741935483872
+R: Documentation,4.032258064516129,29.03225806451613
+R: Code review,4.032258064516129,15.32258064516129
+R: I use AI coding assistants to complete tasks I would struggle to complete alone.,4.032258064516129,31.451612903225808
+R: I would be noticeably less productive without AI coding assistants.,0.8064516129032258,26.61290322580645
+R: I prefer to attempt tasks myself before turning to AI assistance.,12.903225806451612,6.451612903225806
+R: I rely on AI suggestions even when uncertain whether they are correct.,19.35483870967742,4.838709677419355
+R: My reliance on AI coding assistants has increased over the past six months.,2.4193548387096775,29.03225806451613
+R: I am comfortable working on complex coding tasks without AI assistance.,19.35483870967742,1.6129032258064515
+V: Feature implementation,0.0,38.70967741935484
+V: Debugging,0.0,32.25806451612903
+V: Refactoring,0.8064516129032258,29.03225806451613
+V: Testing,4.032258064516129,19.35483870967742
+V: Documentation,0.8064516129032258,28.225806451612907
+V: Code review,1.6129032258064515,33.064516129032256
+V: I review AI-generated code line by line before accepting it.,6.451612903225806,25.806451612903224
+V: I run tests specifically to verify AI-generated code before submitting it.,2.4193548387096775,26.61290322580645
+V: I can usually identify errors in AI-generated code without running it.,4.838709677419355,8.870967741935484
+V: I accept AI-generated suggestions without reviewing them when under time pressure.,6.451612903225806,16.129032258064516
+"V: I modify AI-generated code before including it in my work, rather than using it as-is.",6.451612903225806,11.29032258064516
+V: I rarely question AI-generated code if it looks plausible at first glance.,7.258064516129033,13.709677419354838
+V: I apply the same (or more) scrutiny to AI-generated code as to a colleague's code.,1.6129032258064515,27.419354838709676

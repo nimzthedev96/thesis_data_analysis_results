@@ -1,0 +1,14 @@
+scale,item,reverse_scored,corrected_item_total_correlation,below_threshold_30,alpha_if_item_deleted,scale_alpha
+Reliance (general items),R: I use AI coding assistants to complete tasks I would struggle to complete alone.,no,0.49506389979768084,no,0.545897129882983,0.6407211016223617
+Reliance (general items),R: I would be noticeably less productive without AI coding assistants.,no,0.4802734111661856,no,0.563349342034513,0.6407211016223617
+Reliance (general items),R: I prefer to attempt tasks myself before turning to AI assistance.,yes,0.2648406340358874,yes,0.6408045830745895,0.6407211016223617
+Reliance (general items),R: I rely on AI suggestions even when uncertain whether they are correct.,no,0.2935381313677731,yes,0.6300191925601524,0.6407211016223617
+Reliance (general items),R: My reliance on AI coding assistants has increased over the past six months.,no,0.5621535425569181,no,0.5289438692465767,0.6407211016223617
+Reliance (general items),R: I am comfortable working on complex coding tasks without AI assistance.,yes,0.18967614437932848,yes,0.6581992423172964,0.6407211016223617
+Verification (general items),V: I review AI-generated code line by line before accepting it.,no,0.6056683318524505,no,0.6451892517658976,0.7236604028444124
+Verification (general items),V: I run tests specifically to verify AI-generated code before submitting it.,no,0.26178862023498783,yes,0.7290969685782681,0.7236604028444124
+Verification (general items),V: I can usually identify errors in AI-generated code without running it.,no,0.4442460542719911,no,0.6894505652768779,0.7236604028444124
+Verification (general items),V: I accept AI-generated suggestions without reviewing them when under time pressure.,yes,0.46788347821904264,no,0.6832763088295359,0.7236604028444124
+Verification (general items),"V: I modify AI-generated code before including it in my work, rather than using it as-is.",no,0.47807154945987757,no,0.6815968752985683,0.7236604028444124
+Verification (general items),V: I rarely question AI-generated code if it looks plausible at first glance.,yes,0.353890108942537,no,0.7119402633500578,0.7236604028444124
+Verification (general items),V: I apply the same (or more) scrutiny to AI-generated code as to a colleague's code.,no,0.43420089143358026,no,0.6920145353649215,0.7236604028444124

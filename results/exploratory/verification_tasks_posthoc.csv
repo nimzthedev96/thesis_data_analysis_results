@@ -1,0 +1,16 @@
+Contrast,A,B,Paired,Parametric,T,dof,alternative,p_unc,p_corr,p_adjust,significant_at_05,BF10,cohens_d
+task,V: Code review,V: Debugging,True,True,-0.8909155187041383,123.0,two-sided,0.37471389447610864,1.0,holm,False,0.147,-0.0849357183188223
+task,V: Code review,V: Documentation,True,True,1.1889683435775982,123.0,two-sided,0.23674245371644645,1.0,holm,False,0.198,0.1144811822077428
+task,V: Code review,V: Feature implementation,True,True,-2.922745648251974,123.0,two-sided,0.004130484254795417,0.03717435829315875,holm,True,5.678,-0.30938859864491636
+task,V: Code review,V: Refactoring,True,True,0.0,123.0,two-sided,1.0,1.0,holm,False,0.1,0.0
+task,V: Code review,V: Testing,True,True,3.6690902229045372,123.0,two-sided,0.00036102563180701497,0.004553621386655155,holm,True,51.87,0.35089861812704154
+task,V: Debugging,V: Documentation,True,True,1.706298710456203,123.0,two-sided,0.09047613758571957,0.5428568255143174,holm,False,0.408,0.199735145128189
+task,V: Debugging,V: Feature implementation,True,True,-2.6321802255766134,123.0,two-sided,0.00957096653784519,0.07656773230276152,holm,False,2.699,-0.2232206461423673
+task,V: Debugging,V: Refactoring,True,True,0.8815597033670818,123.0,two-sided,0.3797344012694155,1.0,holm,False,0.146,0.0849357183188223
+task,V: Debugging,V: Testing,True,True,4.036296358879817,123.0,two-sided,9.47750836367304e-05,0.0013268511709142255,holm,True,178.724,0.4350921452163032
+task,V: Documentation,V: Feature implementation,True,True,-3.677662217918568,123.0,two-sided,0.00035027856820424265,0.004553621386655155,holm,True,53.333,-0.42671888483043663
+task,V: Documentation,V: Refactoring,True,True,-0.9909795017819151,123.0,two-sided,0.3236410630349111,1.0,holm,False,0.161,-0.1144811822077428
+task,V: Documentation,V: Testing,True,True,2.031030624920606,123.0,two-sided,0.04440730519833133,0.3108511363883193,holm,False,0.726,0.23845026103957234
+task,V: Feature implementation,V: Refactoring,True,True,3.4883429822237173,123.0,two-sided,0.0006749902419665536,0.007424892661632089,holm,True,29.216,0.30938859864491636
+task,V: Feature implementation,V: Testing,True,True,5.934880488639215,123.0,two-sided,2.786430436633679e-08,4.1796456549505185e-07,holm,True,3.912e+05,0.6613705522850234
+task,V: Refactoring,V: Testing,True,True,3.3256653142195267,123.0,two-sided,0.0011630930653906777,0.011630930653906777,holm,True,17.788,0.35089861812704154

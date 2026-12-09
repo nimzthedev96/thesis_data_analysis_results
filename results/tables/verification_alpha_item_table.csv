@@ -1,0 +1,8 @@
+,item_total_correlation,alpha_if_item_deleted
+V: I review AI-generated code line by line before accepting it.,0.6056683318524505,0.6451892517658976
+V: I run tests specifically to verify AI-generated code before submitting it.,0.26178862023498783,0.7290969685782681
+V: I can usually identify errors in AI-generated code without running it.,0.4442460542719911,0.6894505652768779
+V: I accept AI-generated suggestions without reviewing them when under time pressure.,0.46788347821904264,0.6832763088295359
+"V: I modify AI-generated code before including it in my work, rather than using it as-is.",0.47807154945987757,0.6815968752985683
+V: I rarely question AI-generated code if it looks plausible at first glance.,0.353890108942537,0.7119402633500578
+V: I apply the same (or more) scrutiny to AI-generated code as to a colleague's code.,0.43420089143358026,0.6920145353649215

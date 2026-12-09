@@ -1,0 +1,16 @@
+Contrast,A,B,Paired,Parametric,T,dof,alternative,p_unc,p_corr,p_adjust,significant_at_05,cohens_d
+task,R: Code review,R: Debugging,True,True,-0.939041652696491,123.0,two-sided,0.3495497351898734,1.0,holm,False,-0.09535383391584078
+task,R: Code review,R: Documentation,True,True,-3.610396330064421,123.0,two-sided,0.00044343753835438015,0.0066515630753157026,holm,True,-0.3680103427767599
+task,R: Code review,R: Feature implementation,True,True,-1.661958261557099,123.0,two-sided,0.09906771619914473,0.9906771619914473,holm,False,-0.17413087007120492
+task,R: Code review,R: Refactoring,True,True,-2.031595428659231,123.0,two-sided,0.044349163075674956,0.4878407938324245,holm,False,-0.2345971156998096
+task,R: Code review,R: Testing,True,True,-0.7456284506843918,123.0,two-sided,0.45731443423330015,1.0,holm,False,-0.08948830216829984
+task,R: Debugging,R: Documentation,True,True,-2.540847719462069,123.0,two-sided,0.01230232721358635,0.15993025377662254,holm,False,-0.2876869860940942
+task,R: Debugging,R: Feature implementation,True,True,-0.8066420671815385,123.0,two-sided,0.4214296785132798,1.0,holm,False,-0.07426924305359868
+task,R: Debugging,R: Refactoring,True,True,-1.3344572492552735,123.0,two-sided,0.1845192055538634,1.0,holm,False,-0.14171207317318488
+task,R: Debugging,R: Testing,True,True,0.0,123.0,two-sided,1.0,1.0,holm,False,0.0
+task,R: Documentation,R: Feature implementation,True,True,2.1398610756992107,123.0,two-sided,0.034340954168747835,0.41209145002497405,holm,False,0.24152586294213027
+task,R: Documentation,R: Refactoring,True,True,1.59007682426037,123.0,two-sided,0.11438454776948194,1.0,holm,False,0.16472904299291274
+task,R: Documentation,R: Testing,True,True,2.7449289088858393,123.0,two-sided,0.006959655278545206,0.09743517389963288,holm,False,0.2703642817707909
+task,R: Feature implementation,R: Refactoring,True,True,-0.907311921106132,123.0,two-sided,0.3660160049270755,1.0,holm,False,-0.07806840265468383
+task,R: Feature implementation,R: Testing,True,True,0.6078980975993765,123.0,two-sided,0.5443758535006865,1.0,holm,False,0.06850275915355866
+task,R: Refactoring,R: Testing,True,True,1.21191358764268,123.0,two-sided,0.2278683986858983,1.0,holm,False,0.1315940250378775

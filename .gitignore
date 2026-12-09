@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.mypy_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local data and generated outputs
+.env
+.DS_Store
+
+# Response data (not published)
+data/raw/
+data/processed/
