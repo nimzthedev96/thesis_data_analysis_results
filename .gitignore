@@ -16,3 +16,4 @@ env/
 # Response data (not published)
 data/raw/
 data/processed/
+.vscode/
